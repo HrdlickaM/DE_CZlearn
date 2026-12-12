@@ -1,0 +1,44 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Local configuration & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Android Studio / IntelliJ IDEA
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/tasks.xml
+/.idea/shelf/
+
+# Logs & OS files
+*.log
+*.logcat
+.DS_Store
+Thumbs.db
+
+# Copyrighted textbook materials (kept locally only)
+app/src/main/assets/audio/
+app/src/main/assets/images/
+app/src/main/assets/course/
